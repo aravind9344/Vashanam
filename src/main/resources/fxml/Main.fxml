@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.vashanam.ui.MainController">
+
+    <!-- TOP -->
+    <top>
+
+        <VBox spacing="10" style="-fx-padding:15;">
+
+            <Label text="VASHANAM"
+                   style="-fx-font-size:28; -fx-font-weight:bold;"/>
+
+            <HBox spacing="10">
+
+                <Button fx:id="voiceButton"
+                        text="🎤 Speak"
+                        onAction="#startVoice"
+                />
+
+                <TextField fx:id="searchField"
+                           promptText="Search Song..."
+                           prefWidth="350"/>
+
+                <Button text="📂 Import Folder"
+                        onAction="#importSongs"/>
+
+            </HBox>
+
+        </VBox>
+
+    </top>
+
+    <!-- CENTER -->
+    <center>
+
+        <TableView fx:id="songTable">
+
+            <columns>
+
+                <TableColumn fx:id="titleColumn"
+                             text="Title"
+                             prefWidth="350"/>
+
+                <TableColumn fx:id="artistColumn"
+                             text="Artist"
+                             prefWidth="200"/>
+
+                <TableColumn fx:id="albumColumn"
+                             text="Album"
+                             prefWidth="200"/>
+
+                <TableColumn fx:id="genreColumn"
+                             text="Genre"
+                             prefWidth="150"/>
+
+            </columns>
+
+        </TableView>
+
+    </center>
+
+    <!-- RIGHT -->
+    <right>
+
+        <GridPane fx:id="quickAccessPane"
+                  hgap="10"
+                  vgap="10"
+                  style="-fx-padding:10;"/>
+
+    </right>
+
+    <!-- BOTTOM -->
+    <bottom>
+
+        <VBox spacing="12"
+              alignment="CENTER"
+              style="-fx-padding:15;">
+
+            <Label text="🎵 Now Playing"
+                   style="-fx-font-size:18; -fx-font-weight:bold;"/>
+
+            <!-- Album Cover -->
+            <ImageView fx:id="albumCover"
+                       fitWidth="180"
+                       fitHeight="180"
+                       preserveRatio="true"/>
+
+            <!-- Song Details -->
+            <Label fx:id="nowPlayingTitle"
+                   text="Title : -"/>
+
+            <Label fx:id="nowPlayingArtist"
+                   text="Artist : -"/>
+
+            <Label fx:id="nowPlayingAlbum"
+                   text="Album : -"/>
+            <HBox spacing="10" alignment="CENTER">
+
+                <Label fx:id="currentTime"
+                       text="00:00"/>
+
+                <Slider fx:id="progressSlider"
+                        prefWidth="350"/>
+
+                <Label fx:id="totalTime"
+                       text="00:00"/>
+
+            </HBox>
+
+            <!-- Controls -->
+            <HBox spacing="20" alignment="CENTER">
+
+                <Button fx:id="previousButton"
+                        text="⏮"
+                        styleClass="control-button"
+                        onAction="#previousSong"/>
+
+                <Button fx:id="playPauseButton"
+                        text="▶"
+                        onAction="#togglePlayPause"
+                        styleClass="control-button"/>
+
+                <Button fx:id="stopButton"
+                        text="⏹"
+                        styleClass="control-button"
+                        onAction="#stopSong"/>
+
+                <Button fx:id="nextButton"
+                        text="⏭"
+                        styleClass="control-button"
+                        onAction="#nextSong"/>
+
+            </HBox>
+        </VBox>
+
+    </bottom>
+
+</BorderPane>

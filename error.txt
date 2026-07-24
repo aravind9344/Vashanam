@@ -1,0 +1,56 @@
+[INFO] Error stacktraces are turned on.
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.vashanam:vashanam >------------------------
+[INFO] Building Vashanam 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> javafx:0.0.8:run (default-cli) > process-classes @ vashanam >>>
+[WARNING] 6 problems were encountered while building the effective model for org.openjfx:javafx-controls:jar:21.0.2 during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ vashanam ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 6 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ vashanam ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< javafx:0.0.8:run (default-cli) < process-classes @ vashanam <<<
+[INFO] 
+[INFO] 
+[INFO] --- javafx:0.0.8:run (default-cli) @ vashanam ---
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.2)
+
+2026-07-15T11:57:51.446+05:30  INFO 5088 --- [Vashanam] [           main] com.vashanam.VashanamApplication         : Starting VashanamApplication using Java 21.0.9 with PID 5088 (C:\Users\sarav\Vashanam\target\classes started by sarav in C:\Users\sarav\Vashanam)
+2026-07-15T11:57:51.448+05:30  INFO 5088 --- [Vashanam] [           main] com.vashanam.VashanamApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-07-15T11:57:51.908+05:30  INFO 5088 --- [Vashanam] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-15T11:57:51.952+05:30  INFO 5088 --- [Vashanam] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 34 ms. Found 0 JPA repository interfaces.
+2026-07-15T11:57:52.404+05:30  INFO 5088 --- [Vashanam] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-15T11:57:52.465+05:30  INFO 5088 --- [Vashanam] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-07-15T11:57:52.501+05:30  INFO 5088 --- [Vashanam] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-15T11:57:52.871+05:30  INFO 5088 --- [Vashanam] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-15T11:57:52.893+05:30  INFO 5088 --- [Vashanam] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-15T11:57:53.114+05:30  INFO 5088 --- [Vashanam] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6f347d7
+2026-07-15T11:57:53.116+05:30  INFO 5088 --- [Vashanam] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-15T11:57:53.147+05:30  WARN 5088 --- [Vashanam] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-15T11:57:53.532+05:30  INFO 5088 --- [Vashanam] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-15T11:57:53.540+05:30  INFO 5088 --- [Vashanam] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-15T11:57:53.886+05:30  INFO 5088 --- [Vashanam] [           main] com.vashanam.VashanamApplication         : Started VashanamApplication in 2.818 seconds (process running for 3.315)
+2026-07-15T11:58:04.901+05:30  INFO 5088 --- [Vashanam] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-15T11:58:04.906+05:30  INFO 5088 --- [Vashanam] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-07-15T11:58:04.916+05:30  INFO 5088 --- [Vashanam] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  16.854 s
+[INFO] Finished at: 2026-07-15T11:58:05+05:30
+[INFO] ------------------------------------------------------------------------

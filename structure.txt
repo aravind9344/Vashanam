@@ -1,0 +1,92 @@
+Folder PATH listing
+Volume serial number is 0000004B CC4E:8658
+C:\USERS\SARAV\VASHANAM\SRC\MAIN\JAVA\COM\VASHANAM
+³   VashanamApplication.java
+³   VashanamConfig.java
+³   
+ÃÄÄÄconfig
+³       AppConfig.java
+³       JavaFXConfig.java
+³       
+ÃÄÄÄcontroller
+³       FavoriteController.java
+³       PlaylistController.java
+³       SettingsController.java
+³       SongController.java
+³       VoiceController.java
+³       
+ÃÄÄÄdatabase
+³       Database.java
+³       
+ÃÄÄÄmodel
+³   ³   Favorite.java
+³   ³   FavoriteSlot.java
+³   ³   Playlist.java
+³   ³   Settings.java
+³   ³   Song.java
+³   ³   
+³   ÀÄÄÄvosk-model-small-en-us-0.15
+³       ³   README
+³       ³   
+³       ÃÄÄÄam
+³       ³       final.mdl
+³       ³       
+³       ÃÄÄÄconf
+³       ³       mfcc.conf
+³       ³       model.conf
+³       ³       
+³       ÃÄÄÄgraph
+³       ³   ³   disambig_tid.int
+³       ³   ³   Gr.fst
+³       ³   ³   HCLr.fst
+³       ³   ³   
+³       ³   ÀÄÄÄphones
+³       ³           word_boundary.int
+³       ³           
+³       ÀÄÄÄivector
+³               final.dubm
+³               final.ie
+³               final.mat
+³               global_cmvn.stats
+³               online_cmvn.conf
+³               splice.conf
+³               
+ÃÄÄÄplayer
+³       AudioPlayer.java
+³       Equalizer.java
+³       VolumeManager.java
+³       
+ÃÄÄÄrepository
+³       FavoriteRepository.java
+³       PlaylistRepository.java
+³       SongRepository.java
+³       
+ÃÄÄÄservice
+³       CommandService.java
+³       DeepgramVoiceService.java
+³       FavoriteService.java
+³       ImportService.java
+³       MusicPlayerService.java
+³       PlaybackService.java
+³       PlaylistService.java
+³       QueueService.java
+³       SettingsService.java
+³       SongImportService.java
+³       SongService.java
+³       VoiceRecognitionService.java
+³       VoiceService.java
+³       WhisperVoiceService.java
+³       
+ÃÄÄÄui
+³       FavoriteController.java
+³       MainController.java
+³       PlaylistController.java
+³       SettingsController.java
+³       VashanamUI.java
+³       
+ÃÄÄÄutil
+³       Constants.java
+³       FileUtils.java
+³       TimeUtils.java
+³       
+ÀÄÄÄVashanamConfig
